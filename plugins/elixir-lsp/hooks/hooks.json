@@ -2,10 +2,12 @@
   "hooks": {
     "SessionStart": [
       {
+        "matcher": "startup",
         "hooks": [
           {
             "type": "command",
-            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/check-expert.sh"
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/check-expert.sh",
+            "timeout": 15
           }
         ]
       }
