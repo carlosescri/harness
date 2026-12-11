@@ -23,4 +23,4 @@ jobs:
             [ -e "$f" ] && jq empty "$f"
           done
       - name: Shellcheck
-        run: shellcheck plugins/*/scripts/*.sh
+        run: shellcheck -x plugins/*/scripts/*.sh

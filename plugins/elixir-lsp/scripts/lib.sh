@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# shellcheck disable=SC2034  # variables are consumed by the scripts that source this file
 # Shared helpers for the elixir-lsp scripts. Meant to be sourced, not executed.
 
 REPO="expert-lsp/expert"
