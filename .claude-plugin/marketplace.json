@@ -1,0 +1,17 @@
+{
+  "name": "harness",
+  "owner": {
+    "name": "Carlos Escribano",
+    "url": "https://github.com/carlosescri"
+  },
+  "metadata": {
+    "description": "A personal Claude Code setup: plugins for day-to-day development."
+  },
+  "plugins": [
+    {
+      "name": "elixir-lsp",
+      "source": "./plugins/elixir-lsp",
+      "description": "Elixir language server (Expert) for Claude Code, with a helper to install it."
+    }
+  ]
+}

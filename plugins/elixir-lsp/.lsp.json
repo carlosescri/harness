@@ -1,0 +1,12 @@
+{
+  "expert": {
+    "command": "expert",
+    "args": ["--stdio"],
+    "extensionToLanguage": {
+      ".ex": "elixir",
+      ".exs": "elixir",
+      ".eex": "eelixir",
+      ".heex": "heex"
+    }
+  }
+}

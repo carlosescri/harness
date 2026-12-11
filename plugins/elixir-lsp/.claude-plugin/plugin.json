@@ -1,0 +1,10 @@
+{
+  "name": "elixir-lsp",
+  "description": "Configures Expert, the official Elixir language server, as an LSP for Claude Code, and helps install it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Carlos Escribano",
+    "url": "https://github.com/carlosescri"
+  },
+  "license": "MIT"
+}
